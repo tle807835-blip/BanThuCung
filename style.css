@@ -1,0 +1,429 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    width: 1200px;
+    margin: auto;
+}
+.setion{
+    background-color: rgba(252, 238, 213, 1);
+    position: relative;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.logo{
+    margin-top: 15px;
+}
+
+.TieuDe{
+    color: rgba(0, 52, 89, 1);
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-top: 25px;
+}
+.find{
+    position: relative;
+    margin-top: 15px;
+}
+.find i{
+    position: absolute;
+    left: 15px;
+    top: 14px;
+    color: rgba(102, 116, 121, 1);
+}
+.find input{
+    width: 280px;
+    height: 44px;
+    border-radius: 46px;
+    border: 1px solid rgba(243, 243, 243, 1);
+    border-color: rgba(243, 243, 243, 1);
+    padding-left: 40px;
+}
+.setion .Join{
+    width: 217px;
+    height: 44px;
+    background-color: rgba(0, 52, 89, 1);
+    color: white;
+    border-radius: 57px;
+    border: 1px solid rgba(0, 52, 89, 1);
+    margin-top: 15px;
+}
+
+.box1{
+    display: flex;
+    justify-content: space-between;
+}
+.MoTa{
+    align-content: center;
+    z-index: 2;
+}
+.button-two{
+    display: flex;
+}
+.GioiThieu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 164px;
+    height: 48px;
+    border-radius: 57px;
+    border: 2px solid rgba(0, 52, 89, 1);
+    margin-right: 25px;
+    font-size: 16px;
+    color: rgba(0, 52, 89, 1);
+    background-color: rgba(252, 238, 213, 1);
+}
+.GioiThieu i{
+    border: 1px solid rgba(0, 52, 89, 1);
+    border-radius: 99px;
+    width: 20px;
+    height: 20px;
+    align-content: center;
+    font-size: 10px;
+    margin-left: 10px;
+}
+.KhamPhaNgay{
+    width: 164px;
+    height: 48px;
+    background-color: rgba(0, 52, 89, 1);
+    color: white;
+    border-radius: 57px;
+    border: 1px solid rgba(0, 52, 89, 1);
+}
+.addfriend{
+    font-size: 60px;
+    color: rgba(0, 42, 72, 1);
+    font-weight: 600;
+}
+.happy{
+    font-size: 46px;
+    color: rgba(0, 42, 72, 1);
+    font-weight: 600;
+}
+.ChuvaCun{
+    z-index: 2;
+    height: 475px;
+}
+.VB{
+    width: 490px;
+    height: 72px;
+    font-size: 16px;
+    margin-top: 15px;
+}
+.HV{
+    width: 635px;
+    height: 635px;
+    border-radius: 100px;
+    position: absolute;
+    background-color: rgba(247, 219, 167, 1);
+    top: -600px;
+    left: -0px;
+    transform: rotate(25deg);  
+}
+.HV1{
+    width: 67px;
+    height: 67px;
+    border-radius: 20px;
+    position: absolute;
+    background-color: rgba(247, 219, 167, 1);
+    top: 163px;
+    left: 360px;
+    transform: rotate(25deg);  
+}
+.HV2{
+    width: 635px;
+    height: 635px;
+    border-radius: 100px;
+    position: absolute;
+    background-color: rgba(247, 219, 167, 1);
+    top: 540px;
+    left: 250px;
+    transform: rotate(56deg);  
+}
+.HV3{
+    width: 15px;
+    height: 15px;
+    border-radius: 4px;
+    position: absolute;
+    background-color: rgba(247, 219, 167, 1);
+    top: 100px;
+    left: 980px;
+    transform: rotate(20deg);  
+}
+.HV4{
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    position: absolute;
+    background-color: rgba(247, 219, 167, 1);
+    top: 150px;
+    left: 930px;
+    transform: rotate(22deg);  
+}
+.HV5{
+    width: 22px;
+    height: 23px;
+    border-radius: 9px;
+    position: absolute;
+    background-color: rgba(0, 42, 72, 1);
+    top: 160px;
+    left: 930px;
+    transform: rotate(43deg);  
+}
+.HV6{
+    width: 635px;
+    height: 635px;
+    border-radius: 99px;
+    position: absolute;
+    background-color: rgba(0, 42, 72, 1);
+    top: 300px;
+    left: 1050px;
+    transform: rotate(9deg);  
+}
+.HV7{
+    width: 635px;
+    height: 635px;
+    border-radius: 99px;
+    position: absolute;
+    background-color: rgba(247, 219, 167, 1);
+    top: 260px;
+    left: 1050px;
+    transform: rotate(25deg);  
+}
+.De{
+    background-color: white;
+    z-index: 2;
+    position: relative;
+}
+.white{
+    height: 50px;
+}
+.cogimoi{
+    font-size: 16px;
+}
+.box2{
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    font-weight: 700;
+    color: rgba(0, 52, 89, 1);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.xemthem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 154px;
+    height: 44px;
+    border: 1px solid rgba(0, 52, 89, 1);
+    border-radius: 57px;
+    background-color: white;
+}
+.xemthem .right{
+    margin-left: 10px;
+}
+.menu{
+    display: flex;
+}
+.dog{
+    width: 380px;
+    height: 378px;
+    background-color:rgba(253, 253, 253, 1);
+    margin-right: 10px;
+    border-radius: 12px;
+}
+.dog:last-child{
+    margin-right: -25px;
+}
+.cuncung{
+    margin-top: 10px;
+    margin-left: 8px;
+    width: 264px;
+    height: 264px;
+    border-radius: 12PX;
+}
+.age{
+    display: flex;
+}
+.name{
+    font-size: 16px;
+    font-weight: 700;
+    margin-left: 8px;
+}
+.ChuNhat{
+    font-size: 12px;
+    color: rgba(102, 116, 121, 1);
+    margin: 5px 8px;
+}
+.ChuDam{
+    font-size: 12px;
+    color: rgba(102, 116, 121, 1);
+    font-weight: 700;
+    margin: 5px 2px;
+}
+.gia{
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 8px;
+}
+.menu1{
+    display: flex;
+}
+.setion2{
+    position: relative;
+    background-color: white;
+}
+.banner{
+    position: relative;
+    width: 1200px;
+}
+.backgroundblue{
+    width: 1200px;
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 40px;
+    top: 6px;
+}
+.cocun{
+    margin-top: 28px;
+    height: 350px;
+    width: 466px;
+}
+.MoTa1{
+    margin-top: 50px;
+    z-index: 2;
+}
+.box3{
+    display: flex;
+    justify-content: space-between;
+}
+.dogdog{
+    margin-top: 30px;
+    height: 424px;
+    margin-right: 10px;
+    border-radius: 12px;
+}
+.dogdog:last-child{
+    margin-right: -5px;
+}
+.anhdog{
+    border-radius: 10px;
+    width: 370px;
+    height: 240px;
+}
+.kienthuc{
+    font-size: 10px;
+    margin: 10px;
+    border-radius: 30px;
+    background-color: rgba(0, 167, 231, 1);
+    color: white;
+    border: 1px solid rgba(0, 167, 231, 1);
+    padding: 2px 10px;
+}
+.cogimoi1{
+    font-size: 16px;
+    margin-top: 40px;
+}
+.box4{
+    font-size: 16px;
+    color: rgba(0, 23, 31, 1);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.sc{
+    width: 364px;
+}
+.box5{
+    font-size: 14px;
+}
+.setion4{
+    background-color: rgba(255, 231, 186, 1);
+    padding-top: 50px;
+}
+.box6{
+    position: relative;
+}
+.box7{
+    height: 136px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    background-color: rgba(0, 52, 89, 1);
+    border-radius: 16px;
+    align-items: center;
+}
+.logon{
+    color: white;
+    font-size: 25px;
+    align-content: center;
+    margin-left: 40px;
+}
+.box10{
+    width: 710px;
+    height: 72px;
+    background-color: white;
+    align-content: center;
+    margin: 35px;
+    text-align: center;
+    border-radius: 14px;
+}
+.email{
+    width: 508px;
+    height: 48px;
+    border-radius: 8px;
+    border: 1px solid rgba(153, 162, 165, 1);
+    padding-left: 30px;
+}
+.signup{
+    border-radius: 8px;
+    background-color: rgba(0, 52, 89, 1);
+    color: white;
+    width: 163px;
+    height: 48px;
+    border: 1px solid rgba(0, 52, 89, 1);
+}
+
+.box8{
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+}
+.box11{
+    display: flex;
+    width: 468px;
+    height: 24px;
+    justify-content: space-between;
+}
+.box12{
+    display: flex;
+    width: 216px;
+    height: 24px;
+    justify-content: space-between;
+}
+.box9{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+.p1{
+    color: rgba(102, 116, 121, 1);
+    font-size: 14px;
+    align-content: center;
+}
+.box13{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 250px;
+}
